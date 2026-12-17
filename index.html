@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FloweyDev – Game Developer</title>
+<meta name="description" content="Portfolio of FloweyDev, game developer. Playable projects and systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#0b0d10; --grid:#343d4a; --ink:#e7edf5; --muted:#aab4c0;
+  --blue:#8ab4ff; --gold:#f2b632; --card:#171c24;
+  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+  --body:"Hanken Grotesk",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.05rem/1.6 var(--body)}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0}
+nav b{font:800 1.2rem var(--head)}
+nav a{margin-left:1.25rem;color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--blue)}
+
+/* Intro */
+.hero{padding:3rem 0 1.5rem;text-align:center}
+.hero h1{font-size:clamp(3rem,8vw,5rem)}
+h1{font:800 clamp(2.4rem,6vw,4.2rem)/1.02 var(--head);margin:0 0 1rem;letter-spacing:-.02em}
+.hero p{max-width:34rem;color:var(--muted);margin:0 auto 1.5rem}
+.btn{display:inline-block;background:var(--blue);color:var(--paper);padding:.7rem 1.2rem;border-radius:4px;text-decoration:none;font-weight:600}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:.5rem}
+
+section{padding:3rem 0;border-top:2px solid var(--ink)}
+h2{font:800 2rem var(--head);margin:0 0 1.5rem}
+
+/* Projects */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.5rem}
+.project{background:var(--card);border:2px solid var(--ink);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:16/10;background:var(--card);display:grid;place-items:center;color:#9fb0cc;font-size:.9rem}
+.thumb img,.thumb video{width:100%;height:100%;object-fit:cover;display:block}
+.body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.body h3{font:800 1.3rem var(--head);margin:0}
+.body p{margin:0;color:var(--muted)}
+.meta{font-size:.9rem;color:var(--ink)}
+.links{margin-top:auto;padding-top:.5rem;display:flex;gap:1rem;font-weight:600}
+.roles{display:flex;flex-wrap:wrap;gap:.35rem;padding:0;margin:0;list-style:none}
+.roles li{border:1.5px solid var(--ink);border-radius:3px;padding:.1rem .55rem;font-size:.85rem;font-weight:600}
+
+/* Play section */
+.game-frame{
+  aspect-ratio:16/9;
+  width:100%;
+  background:var(--ink);
+  border:2px solid var(--ink);
+  border-radius:6px;
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+}
+.game-frame iframe{width:100%;height:100%;border:0;display:block}
+.linkbtn{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--blue);text-decoration:underline;cursor:pointer}
+
+/* About / contact */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0;list-style:none}
+.tools li{background:var(--gold);color:var(--paper);padding:.2rem .7rem;border-radius:3px;font-weight:600;font-size:.95rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+
+@media (max-width:760px){
+  .about{grid-template-columns:1fr}
+  nav a{margin-left:.9rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!--<nav>
+    <b>FloweyDev</b>
+    <div><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  </nav>-->
+
+  <header class="hero">
+    <div>
+      <h1>Jamie</h1>
+      <p>Game developer working in Unity and C#. I love playing games as much as I love working on them :). Below are some of my projects. You can play 2 of them on this site or via the Itch.io linked at the bottom. </p>
+      <!-- <a class="btn" href="#projects">Play my games</a><a class="btn alt" href="#contact">Get in touch</a> -->
+    </div>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+     <article class="project">
+        <div class="thumb">
+          <img src="images/SpinTheNarrativeLogo.png" alt="Spin the Narrative project preview" />
+        </div>
+        <div class="body">
+          <h3>Spin the Narrative!</h3>
+          <p>A game created during a game jam about spinning the narrative in your favor to manipulate the masses.</p>
+            <ul class="roles">
+              <li>Gameplay programmer</li>
+              <li>Game designer</li>
+              <li>Writer</li>
+              <li>Artist</li>
+            </ul>
+          <div class="meta">Unity · Team of 4 · 7 days</div>
+          <div class="links"><a href="#play" onclick="selectGame2()">Play</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <div class="thumb">
+          <img src="images/CardsOfTimeLogo.png" alt="Cards of Time project preview" />
+        </div>
+        <div class="body">
+          <h3>Cards of Time</h3>
+          <p>A card game where your health is time and you are constantly running out. Created during the GMTK game jam.</p>
+            <ul class="roles">
+              <li>Gameplay programmer</li>
+              <li>Game designer</li>
+              <li>Artist</li>
+            </ul>
+          <div class="meta">Unity · Solo · 3 days</div>
+          <div class="links"><a href="#play" onclick="selectGame1()">Play</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <div class="thumb"><video src="videos/DroneDemo.mp4" poster="images/DroneDemoPoster.png" controls autoplay loop muted playsinline></video></div>
+        <div class="body">
+          <h3>Drone System</h3>
+          <p>My current project. A realistic Drone System, made for a so far unnamed game about transporting goods with a drone, inspired by Death Stranding.</p>
+          <ul class="roles">
+            <li>Programmer</li>
+            <li>Systems Designer</li>
+          </ul>
+          <div class="meta">Unity · Solo · Ongoing</div>
+          <!-- <div class="links"><a href="#">Play</a><a href="#">Code</a></div> -->
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="play">
+    <h2>Play: Cards of Time</h2>
+    <div class="game-frame" id="gameFrame">
+      <button class="btn" id="loadGameButton">Click to load Cards of Time</button>
+    </div>
+    <p class="hint">Best played on desktop with a keyboard. <button class="linkbtn" id="fsBtn">Fullscreen</button></p>
+  </section>
+
+  <section id="about" class="about">
+    <div>
+      <h2>About</h2>
+      <p> I'm based from Düsseldorf, Germany. I got into games at a young age, and they've been with me ever since. Eventually, I also picked up a love for programming and a combination of those two passions led me to pursue a career in game development. I'm currently looking to work on innovative gameplay systems and immersive experiences, and I'm open to jobs, internships, or collaborations in the game development field.</p>
+    </div>
+    <div>
+      <h2>Tools</h2>
+      <ul class="tools"><li>Unity</li><li>Godot</li><li>C#</li><li>Git</li><li>Blender</li><li>C</li><li>C++</li><li>Java</li><li>OpenGL/GLSL</li><li>HTML</li><li>TypeScript</li><li>React</li></ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:floweydevs@gmail.com">floweydevs@gmail.com</a> · <a href="https://github.com/JamieGFL">GitHub</a> · <a href="https://jflowey.itch.io/">itch.io</a> · <a href="https://www.linkedin.com/in/jamie-gerlach-b92880271/">LinkedIn</a></p>
+  </section>
+
+  <footer>© <span id="yr"></span> FloweyDev</footer>
+</div>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Load the game in an iframe.
+var gameFrame = document.getElementById('gameFrame');
+var selectedGame = loadGame1;
+
+function selectGame(gameLoader, title){
+  selectedGame = gameLoader;
+  document.querySelector('#play h2').textContent = 'Play: ' + title;
+
+  var currentFrame = gameFrame.querySelector('iframe');
+  if (currentFrame) {
+    var button = document.createElement('button');
+    button.className = 'btn';
+    button.id = 'loadGameButton';
+    button.textContent = 'Click to load ' + title;
+    button.addEventListener('click', loadSelectedGame);
+    gameFrame.replaceChild(button, currentFrame);
+  } else {
+    document.getElementById('loadGameButton').textContent = 'Click to load ' + title;
+  }
+}
+
+function selectGame1(){
+  selectGame(loadGame1, 'Cards of Time');
+}
+
+function selectGame2(){
+  selectGame(loadGame2, 'Spin the Narrative');
+}
+
+function loadSelectedGame(){
+  selectedGame();
+}
+
+function loadGame(src, title){
+  var currentFrame = gameFrame.querySelector('iframe');
+  if (currentFrame && currentFrame.getAttribute('src') === src) return;
+
+  var f = document.createElement('iframe');
+  f.src = src;
+  f.title = title + ', playable in browser';
+  f.allow = 'fullscreen; autoplay';
+  f.allowFullscreen = true;
+  gameFrame.innerHTML = '';
+  gameFrame.appendChild(f);
+  f.addEventListener('load', function(){ f.focus(); });
+  document.querySelector('#play h2').textContent = 'Play: ' + title;
+}
+
+function loadGame1(){
+  loadGame('games/cardsoftime/index.html', 'Cards of Time');
+}
+
+function loadGame2(){
+  loadGame('games/spinthenarrative/index.html', 'Spin the Narrative');
+}
+
+document.getElementById('loadGameButton').addEventListener('click', loadSelectedGame);
+
+
+document.getElementById('fsBtn').addEventListener('click', function(){
+  selectedGame();
+  var f = gameFrame.querySelector('iframe');
+  if (f && f.requestFullscreen) f.requestFullscreen();
+});
+</script>
+</body>
+</html>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Unity Web Player | Spin The Narrative</title>
+    <style>
+      html, body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: auto;
+      }
+
+      #unity-canvas {
+        display: block;
+        width: 100% !important;
+        height: 100% !important;
+      }
+    </style>
+  </head>
